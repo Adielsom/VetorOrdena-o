@@ -33,8 +33,6 @@ int main() {
         }
         printf("--------------------------------------------------------------------------\n");
     }
-
-    printf("\nTeste concluido! Copie os dados acima para sua planilha.\n");
     return 0;
 }
 
